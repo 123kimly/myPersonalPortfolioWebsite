@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/25dead5bd3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div id="header">
+    <div class="container">
+      <nav>
+        <ul id="sidemenu">
+          <li><a href="#header">HOME</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#service">SERVICES</a></li>
+          <li><a href="#portfolio">PORTFOLIO</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+          <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+        </ul>
+        <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+      </nav>
+      <div class="header-text">
+        <p>Personal Portfolio Website</p>
+        <h1>Hi, I'm <span>Kimly</span></h1>
+        <h1>Matha from Cambodia</h1>
+      </div>
+    </div>
+  </div>
+
+  <!----------------- ABOUT ----------------->
+  <div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="picture/1.jpg">
+        </div>
+        <div class="about-col-2">
+          <h1 class="sub-title">ABOUT ME</h1>
+          <p>Hi! My name is Matha. I love learning and sharing knowledge, especially in simple and fun ways. I’m passionate about education, design, and technology. My dream is to become a teacher one day so I can inspire and support students just like me.
+
+I also enjoy exploring local culture, food, and the beautiful places in my hometown, Battambang. I believe in growing through challenges, staying positive, and helping others whenever I can.
+
+Whether I’m creating educational content, discovering something new, or spreading kindness, I always try to make a difference—even if it’s in small ways.</p>
+
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+            <p class="tab-links" onclick="opentab('experience')">Experience</p>
+            <p class="tab-links" onclick="opentab('education')">Education</p>
+          </div>
+
+          <div class="tab-contents active-tab" id="skills">
+            <ul>
+              <li><span>Communication</span><br>I express ideas clearly and listen actively to others.</li>
+              <li><span>Teaching and explanation</span><br>I enjoy breaking down complex topics into simple, easy-to-understand lessons.</li>
+              <li><span>Leadership</span><br>I guide and support my team to achieve goals together.</li>
+              <li><span>Team work</span><br>I collaborate well with others and value everyone's contribution.</li>
+              <li><span>Self-motivation</span><br>I stay focused and driven, even without supervision.</li>
+              <li><span>Classroom management</span><br>I create organized and engaging learning environments for students.</li>
+            </ul>
+          </div>
+
+          <div class="tab-contents" id="experience">
+            <ul>
+              <li><span>English Teacher </span><br>Worked as a Private Teacher for kid students </li>
+              <li><span>Math Teacher </span><br>Worked as a Private Teacher for students grade 7 to 9 </li>
+              <li><span>Volunteer Work</span><br>I support others in their growth and help them build leadership skills.</li>
+            </ul>
+          </div>
+
+          <div class="tab-contents" id="education">
+            <ul>
+              <li><span>Graduated a high school </span><br>AnlongVil High School (grade C) </li>
+              <li><span>Bachelor's Degree in information technology </span><br>Currently studying-year1</li>
+              
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!----------------- SERVICES ----------------->
+  <div id="service">
+    <div class="container">
+      <h1 class="sub-title">My Services</h1>
+      <div class="services-list">
+        <div>
+          <i class="fa-solid fa-code"></i>
+          <h2>UX/UI Design</h2>
+          <p>Creating user-friendly and beautiful designs to improve user experience.</p>
+          <a href="#">Learn more</a>
+        </div>
+        <div>
+          <i class="fa-solid fa-person-chalkboard"></i>
+          <h2>Teacher</h2>
+          <p>Helping students learn effectively with clear explanations and engaging lessons.</p>
+          <a href="#">Learn more</a>
+        </div>
+        <div>
+           <i class="fa-solid fa-microphone"></i>
+          <h2>Public Speaker</h2>
+          <p>Delivering inspiring talks to motivate and educate audiences of all sizes.</p>
+          <a href="#">Learn more</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!----------------- PORTFOLIO ----------------->
+  <div id="portfolio">
+    <div class="container">
+      <h1 class="sub-title">My Work</h1>
+      <div class="work-list">
+        <div class="work">
+          <img src="picture/math.jpg">
+          <div class="layer">
+            <h3>Math Teacher</h3>
+            <p>Designed engaging lesson plans that help students master math concepts easily.</p>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="picture/english.jpg">
+          <div class="layer">
+            <h3>English Teacher</h3>
+            <p>Created interactive activities to improve student communication and grammar skills.</p>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="picture/speaker.jpg">
+          <div class="layer">
+            <h3>Public Speaker</h3>
+            <p>Delivered motivational speeches that inspired audiences to achieve their goals.</p>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="btn">See More</a>
+    </div>
+  </div>
+
+  <!----------------- CONTACT ----------------->
+  <div id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title">Contact Me</h1>
+          <p><i class="fa-solid fa-paper-plane"></i> kimlymatha168btb@gmail.com</p>
+          <p><i class="fa-solid fa-phone"></i> 0967817624</p>
+          <div class="social-icons">
+            <a href="https://facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter-square"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+          <a href="Matha CV.pdf" download class="btn btn2">Download CV</a>
+        </div>
+        <div class="contact-right">
+          <form name="submit-to-google-sheet">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="6" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+          </form>
+          <span id="msg"></span>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; kimly matha <i class="fa-solid fa-heart"></i> </p>
+    </div>
+  </div>
+
+  <script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname) {
+      for (tablink of tablinks) {
+        tablink.classList.remove("active-link");
+      }
+      for (tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
+      }
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+  </script>
+
+  <script>
+    var sidemenu = document.getElementById("sidemenu");
+    function openmenu() {
+      sidemenu.style.right = "0";
+    }
+    function closemenu() {
+      sidemenu.style.right = "-200px";
+    }
+  </script>
+
+  <script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbyTUncRPPd4C2XqUaK-Edx1KRtufGUfkhSCUbCHNBGD7MASt_DYRH_XnSJHYEbB8pI9/exec';
+    const form = document.forms['submit-to-google-sheet'];
+    const msg = document.getElementById("msg");
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+        .then(response => {
+          msg.innerHTML = "Message sent successfully";
+          setTimeout(() => msg.innerHTML = "", 5000);
+          form.reset();
+        })
+        .catch(error => console.error('Error!', error.message));
+    });
+  </script>
+</body>
+</html>
